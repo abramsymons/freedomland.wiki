@@ -4,11 +4,10 @@
 
 A Window to the Future of Ethereum as a Free Economic Territory
 
-Business White Paper D01
-
 &nbsp;
 
 &nbsp;
+
 
 
 
