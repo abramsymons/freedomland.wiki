@@ -274,13 +274,13 @@ In response to this claim, it should be noted that the only advantage of Ether d
 
 
 
-**A Money for Ethereum Holders**
+### A Money for Ethereum Holders
 
 Those who have Ethereum do not ever like to use it in their purchases. For instance, if they give a seller one of their Ethers to buy an iPhone, they are likely to regret in the next few months that I could buy two iPhones with this Ether. But EtherBank solves this problem for Ethereum holders! Current banks allow holders of the traditional assets, such as the property or stocks, to get a loan using property or stock as collateral, and to be sure that when they repay the money, the property or stock will be returned to them. EtherBank smart contract is in fact a new generation of bank that allows Ethereum holders, as a new generation of assets, to take out interest-free loans for their daily expenses and to be sure that their Ethereum will be given back to them when they repay their loans. In addition, since the value of Ether dollar is fixed, borrowers will never be worried that they might be losing out due to Ether dollar’s value growth at the time of settling their loans in the future. The most important point here is that since there are a lot of loan applicants in EtherBank and that the amount of loan payment is limited, EtherBank smart contract prioritizes them and those who have kept more Ether dollars for a longer period of time are in the first priority of getting a loan. Hence, many would like to save their money in Ether dollar form instead of storing in the banks in order to be able to get more points to receive an Ether dollar loan in case of need; or sell these points to other Ether holders if they don’t need any loan.
 
 
 
-**A Money for Internet Payments**
+### A Money for Internet Payments
 
 One of the signs of disparity between the current monetary systems and the information age is the difficulty in e-commerce payment. In an era where messages are transmitted in a fraction of a second, it is still necessary to wait for days to transfer money. The growing use of online payment services, such as PayPal, is a clear indication of the inefficiency and difficulties in online payments. Today, only PayPal has more than 200 million users and each year over $400 billion of Internet payments are made in this platform. PayPal, on average, receives nearly a 4% fee in each transaction, earning $13 billion annually. However, whether PayPal or any other platform like Google Pay, Apple Pay, and Amazon Pay are able to solve the existing structural inefficiencies in the system of online payments?
 
@@ -290,19 +290,19 @@ Firstly, since Ether dollar is based on blockchain and belongs to the cryptocurr
 
 
 
-**A Money for Free Trade**
+### A Money for Free Trade
 
 The world is moving so fast towards the Post-World War I conditions. The growing conflict between governments has had a significant impact on the growth of the adoption of the restrictive trade policies between countries. The United States has boycotted many exchanges with Russia, and it is not unlikely that the growing frictions between the United States and China would lead the US to make such policies toward China. Under such circumstances, Ether dollar (as a money which is not controlled by the governments) can be very attractive to the merchants who tend to overcome the barriers imposed by the governments in order to trade freely; on the other hand, the high fluctuation rate in the current cryptocurrencies does not allow merchants to use them in exchanges and store them as a substitute for the government-issued money. Using Ether dollar as a currency would not be limited to merchants. Governments, though do not like the restrictions placed by them to be violated by others, are highly inclined to use the cryptocurrencies to reduce the restrictions imposed on them by others! Therefore, a fixed-value cryptocurrency can quickly become as a tool for the governments to reduce the restrictions imposed on them by the other governments. The result of this game after a short time is definitely nothing but the failure of the governments at restricting the trade, the growing growth of the free trade and, of course, the transformation  of a part of the more than ten trillion dollar worldwide foreign-exchange reserves held by governments into the cryptocurrencies with the fixed values.
 
 
 
-**A Money for the Temporary Withdrawal of Cryptocurrency Market**
+### A Money for the Temporary Withdrawal of Cryptocurrency Market
 
 The market size of cryptocurrencies today is close to $500 billion, and all those who have bought them have done this for speculation and a hope for future profit. Many speculators deal with in this market on a daily basis, and when they think the entire market would face price collapses, they sell their cryptocurrency assets and convert them into dollars, and as soon as the price falls, they buy cryptocurrencies again to profit from the rising prices. But this is simply possible as long as the Federal Reserve does not decide to close the cryptocurrencies exchanges! The Federal Reserve officials have repeatedly stated that since the size of this market is small, it does not seem to pose a risk to the economy, and therefore they would not intervene in this matter. However, many of us know that soon the cryptocurrency market will expand so much that the Federal Reserve officials feel threatened, and adopt the same policies as China and East Asia on cryptocurrencies. In such a situation, the cryptocurrency market traders would definitely need to replace dollar with an alternative fixed-value option so as to take short position on cryptocurrencies in the bear market. In this case, Ether dollar as money in the world of cryptocurrencies can easily meet this need.
 
 
 
-**A Money to Escape from the Inflation or Hyperinflation of Government-issued Monies**
+### A Money to Escape from the Inflation or Hyperinflation of Government-issued Monies
 
 People in the United States or Europe with 2% inflation rate may not have to replace their money with a fixed-value cryptocurrency. But for those who live in countries where the inflation rate is higher than 10%, Ether dollar will be a great choice as money. You have surely heard that Bitcoin is now widely used in a country like Venezuela with a few thousand percent inflation. Ether dollar can definitely be a much more attractive option for the inflation condition, since it does not pose any risk of price reduction (unlike Bitcoin). Ether dollar does not tie its value even with the US dollar, which is currently the most stable currency of the world. Ether dollar has a steady price, even if the value of US dollar is down by about 6% in one year (like the post-crisis situation in 2008).
 
