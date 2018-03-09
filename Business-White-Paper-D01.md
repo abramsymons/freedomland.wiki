@@ -642,7 +642,7 @@ We think the power which has made current hundreds of billions of dollar market,
 
 * In this phase, with the selection of Cryptocongress registrant members, 6 of the people who most help Cryptocongress, after the pre-sale and before the original sale, to succeed and become known will be added to the team of five Cryptocongress founders.
 
-* Part of the revenue earned in the original sale, which is to be spent on implementing Cryptocongress fork of Ethereum, will be transferred to a 6-of-11 multi-sign account with the signature right of Cryptocongress founder team.
+* Part of the revenue earned in the original sale, which is to be spent on implementing high quality implementation of the final version of Cryptocongress and Ether dollar smart contracts, will be transferred to a 6-of-11 multi-sign account with the signature right of Cryptocongress founder team.
 
 
 
