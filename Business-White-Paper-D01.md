@@ -35,6 +35,10 @@ Table of Contents
       * [2nd Milestone](#2nd-milestone)
       * [3rd Milestone](#3rd-milestone)
 
+&nbsp;
+
+&nbsp;
+
 # Ether Dollar, the Money of Ethereum Territory
 &nbsp;
 
