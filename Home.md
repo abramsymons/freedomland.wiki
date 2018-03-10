@@ -21,7 +21,7 @@ Table of Contents
 
    * [Ether Dollar, the Money of Ethereum Territory](#ether-dollar-the-money-of-ethereum-territory)
       * [Why are today’s cryptocurrencies  assets not money?](#why-are-todays-cryptocurrencies--assets-not-money)
-      * [“Ether dollar” vs “US dollar”, Which one does offer more stability?](#ether-dollar-vs-us-dollar-which-one-does-offer-more-stability)
+      * [EtherBank vs Central banks, Which one does offer more stability?](#etherbank-vs-central-banks-which-one-does-offer-more-stability)
       * [How to measure the decline or growth of Ether dollar’s value?](#how-to-measure-the-decline-or-growth-of-ether-dollars-value)
       * [Can “Proof of Stake” be used to find a decentralized and trustworthy price feed?](#can-proof-of-stake-be-used-to-find-a-decentralized-and-trustworthy-price-feed)
    * [Cryptocongress, A New Approach to Decentralized Trust](#cryptocongress-a-new-approach-to-decentralized-trust)
@@ -78,7 +78,7 @@ Therefore, current cryptocurrencies will never be a good option to save for thos
 
 
 &nbsp;
-## “Ether dollar” vs “US dollar”, Which one does offer more stability?
+## EtherBank vs Central banks, Which one does offer more stability?
 
 A money can have a fixed value when it is created as demand grows and eliminated as demand decreases. Otherwise, like current cryptocurrencies, with rising demand, price increases and with falling demand price will fall.
 
