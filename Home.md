@@ -75,10 +75,6 @@ Table of Contents
       * [Non monetary and financial applications of Cryptocongress](#non-monetary-and-financial-applications-of-cryptocongress)
    * [FAQ](#faq)
       * [Who are we and what is our goal?](#who-are-we-and-what-is-our-goal)
-   * [ROADMAP](#roadmap)
-      * [1st Milestone](#1st-milestone)
-      * [2nd Milestone](#2nd-milestone)
-      * [3rd Milestone](#3rd-milestone)
 
 &nbsp;
 
@@ -129,11 +125,9 @@ One of the important questions to be answered is that, how should we measure the
 
 In the monetary system today, central banks measure the inflation rate by defining a basket of goods and services and continuous monitoring of the price of this basket of goods and services. As long as the goods and services in the economy are not generally and inclusively priced with Ether dollar, there is a quick way to measure its inflation. We can observe Ether dollar exchange price with the US dollar on the market and, by combining this price with the US inflation; we measure the inflation of Ether dollar.
 
-Each Ether dollar is equivalent to one US dollar at the beginning of 2018. Now suppose that today, at the beginning of 2021, the US inflation in 2018, 2019, 2020 was 6%, 12%, 4%, respectively. Accordingly, the multiplication of 1.06 at 1.12 at 1.04 would result in 1.23 as the current exchange rate of Ether dollar to the US dollar. Obviously, if the  price at that time in the market was less than that, the lending should be stopped and, if more, it should be resumed.
+Each Ether dollar is equivalent to purchasing power of US dollar at 2014, the starting year of Ethereum project. The US inflation in 2014, 2015, 2016, 2017 and 2018 was 0.8%, 0.7%, 2.1%, 2.1% and 2.8% respectively. Accordingly, the multiplication of 1.008 at 1.007 at 1.021 at 1.021 at 1.028 would result in 1.087 as the current exchange rate of Ether dollar to the US dollar at the end of 2018. Obviously, if the  price at that time in the market was less than that, the lending should be stopped and, if more, it should be resumed.
 
-It can be done with Euro, China Yuan or any other money. That is, in terms of the conversion rate of the dollar to the Euro and the Yuan, each Ether dollar equals 0.84 Euros and 6.57 Yuan at the beginning of 2018 and, given the inflation of these countries; it is possible to calculate Ether dollar price in Euros and Yuan at any time.
-
-As long as traditional currencies like the USD, Euro and Yuan are prevalent, anyone can simply calculate whether lending should now be stopped or resumed. On the other hand, whenever the governments’ money, which is the pricing criteria today, falls and disappears and the goods and services were extensively priced in Ether dollar, it is easy to measure the decrease or increase in Ether dollar’s value by observing market prices.
+As long as United States Dollar is prevalent, anyone can simply calculate whether lending should now be stopped or resumed. On the other hand, whenever United States Dollar, which is the pricing criteria today, falls and disappears and the goods and services were extensively priced in Ether dollar, it is easy to measure the decrease or increase in Ether dollar’s value by observing market prices.
 
 
 
@@ -280,19 +274,13 @@ For example, if Cryptocongress reaches $2 billion revenue annually, one quarter 
 
 
 
-Cryptocongress is not a static entity. Cryptocongress at its first genesis step, is born and deployed onto Ethereum network based on this list of 7400 people and the scores extracted from Twitter, but is gradually grown and evolved by the members.  Cryptocongress evolves in three ways:
+Cryptocongress is not a static entity. Cryptocongress at its first genesis step, is born and deployed onto Ethereum network based on this list of 7400 people and the scores extracted from Twitter, but is gradually grown and evolved by the members. In fact Cryptocongress is a living, dynamic and growing organism and its initial members represent it only at its birth and infancy. After the birth of Cryptocongress by deploying it on Ethereum network with the help of initial members, adding new members to it and increasing their “social capital” are based on a very simple rule.
 
-* In Cryptocongress, if a member gives a dishonest and indefensible answer to questions or does not participate in voting as indefensible, the other members are obliged to interpellate and expel him from the congress. The term "indefensible" means that if the voter, with an acceptable justification, such as existing technical problems in his voting infrastructure, gave one or more dishonest votes or did not participate in the voting, he would not be expelled from Cryptocongress. Contracts that use Cryptocongress are obliged to remove high-margin responses, away from other responses, if necessary, so that they do not suffer in the event of a problem for one or more voters of the system.
+As miners are annually awarded tens of billion dollars for securing the first generation of cryptocurrencies against “double spending” attacks, the rewards for securing Ether dollar stability by providing a reliable "price feed" will be allocated to Cryptocongress. Half of this huge source of capital will be distributed among members of Cryptocongress, and the other half, by their collective and structured decision, will be given as a gift to those contributing to important projects which are influential in the future of blockchain. Whenever an entrepreneur is gifted by Cryptocongress for his participation in the development of blockchain world, his “social capital” coefficient in Cryptocongress will also grow in proportion to the amount of gift he received from Cryptocongress.
 
-* Cryptocongress members add 10 new members to it each month through an internal election. People may still have not been placed in the elementary list of eligible people for registration in Cryptocongress due to not being active on the Twitter platform despite the fact that they are the blockchain's elites and entrepreneurs. More importantly, blockchain is an emerging space with high growth rates and will definitely find new elites over time. Adding 10 members per month to Cryptocongress allows it to grow and mature gradually with the growth of blockchain space. In this election, any current member of Cryptocongress can vote for one person. At the end, the top 10 people who have received the most votes will be added to Cryptocongress. The score of each newly added person at the entry will be equal to the percentage of the number of votes received to the number of current members of the congress.
+This simple rule in defining the "social capital" coefficient in Cryptocongress will make Cryptocongress a living and growing entity that can gradually admit new entrepreneurs of blockchain world and make the "social capital" coefficient of its members grow in proportion to their activities.
 
-* In Cryptocongress, each member can give one score per a week to another member of Cryptocongress who she/he thinks has a lower score to his/her merit: in this way, members who have recently been added to Cryptocongress can gradually gain their worthy score and position in Cryptocongress: as well, the proportion of positions and scores in Cryptocongress will be out of a static state and will modify itself corresponding to the passage of time and the growth of blockchain space.
-
-
-
-
-
-
+In Cryptocongress, while "social capital" increases by receiving gifts from the professional community, when the price announced by a member is far distant from the average price announced by the others, the “social capital” of that member will decrease.
 
 
 &nbsp;
